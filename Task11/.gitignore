@@ -1,0 +1,30 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+.vscode/
+
+# Сгенерированный код коммитится: так виден результат заданий
+
+# Нативные сборки
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Локальные артефакты лаборатории
+*.log
+labs/**/pubspec.lock
+packages/**/pubspec.lock
+!app/pubspec.lock
+screenshots/*.png
+docs/oss_licenses.json
+pubspec_overrides.yaml
+.melos_tool/
